@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChillByte Code Playground</title>
+    <link rel="stylesheet" href="roughhh.css">
+</head>
+<body>
+    <div class="playground-container">
+        <header class="header">
+            <h1>🌌 ChillByte</h1>
+            <button id="run-btn" class="holo-btn">▶️ Run Code</button>
+        </header>
+
+        <div class="editor-panel">
+            <div class="code-editor html-editor">
+                <h2>HTML</h2>
+                <textarea id="html-code" placeholder="Write your HTML here..."></textarea>
+            </div>
+            <div class="code-editor css-editor">
+                <h2>CSS</h2>
+                <textarea id="css-code" placeholder="Write your CSS here..."></textarea>
+            </div>
+            <div class="code-editor js-editor">
+                <h2>JS</h2>
+                <textarea id="js-code" placeholder="Write your JavaScript here..."></textarea>
+            </div>
+        </div>
+
+        <div class="output-panel">
+            <h2>OUTPUT</h2>
+            <iframe id="output-frame"></iframe>
+        </div>
+    </div>
+    <script src="roughhh.js"></script>
+</body>
+</html>

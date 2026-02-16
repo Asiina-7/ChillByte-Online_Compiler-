@@ -1,0 +1,159 @@
+/* Base & Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --bg-dark: #12121c; /* Deep Space Black */
+    --bg-light-dark: #1e1e3f; /* Dark Purple */
+    --accent-blue: #89e4ff; /* Neon Blue */
+    --accent-pink: #b12791; /* Neon Pink */
+    --text-color: #f0f0ff; /* Off-White */
+    --border-color: #3b3b6b;
+}
+
+body {
+    /* Dreamy, Classic, Modern Gradient Background */
+    background: linear-gradient(135deg, var(--bg-dark) 0%, #080816 50%, var(--bg-dark) 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+.playground-container {
+    width: 95%;
+    max-width: 1400px;
+    background-color: rgba(30, 30, 63, 0.9); /* Slightly transparent for depth */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 50px rgba(137, 228, 255, 0.1); /* Deep Shadow + Subtle Glow */
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: var(--bg-light-dark);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    color: var(--accent-blue);
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px var(--accent-blue);
+}
+
+/* Holo Button (Attractive & Modern) */
+.holo-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+    text-shadow: 0 0 5px var(--accent-pink);
+    box-shadow: 0 0 15px var(--accent-pink), inset 0 0 5px var(--accent-pink);
+    border: 1px solid var(--accent-pink);
+}
+
+.holo-btn:hover {
+    background-color: var(--accent-pink);
+    color: var(--bg-dark);
+    box-shadow: 0 0 20px var(--accent-pink), 0 0 30px var(--accent-pink), inset 0 0 10px var(--accent-blue);
+    transform: translateY(-2px);
+}
+
+/* Editor Panel Layout */
+.editor-panel {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+}
+
+.code-editor {
+    flex: 1;
+    background-color: var(--bg-dark);
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    min-height: 300px; /* Consistent height */
+    display: flex;
+    flex-direction: column;
+}
+
+.code-editor h2 {
+    font-size: 1.1rem;
+    color: var(--accent-blue);
+    margin-bottom: 5px;
+    border-bottom: 2px solid var(--accent-blue);
+    padding-bottom: 3px;
+}
+
+/* Textarea Styling (Code Input) */
+textarea {
+    flex-grow: 1;
+    width: 100%;
+    resize: none;
+    background-color: #0d0d14; /* Darker than panel for contrast */
+    color: var(--text-color);
+    border: 1px solid #333;
+    padding: 10px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+    border-radius: 5px;
+    caret-color: var(--accent-pink); /* Attractive cursor color */
+}
+
+textarea:focus {
+    outline: none;
+    border-color: var(--accent-pink);
+    box-shadow: 0 0 10px rgba(255, 137, 228, 0.5);
+}
+
+/* Output Panel */
+.output-panel {
+    padding: 0 15px 15px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.output-panel h2 {
+    font-size: 1.2rem;
+    color: var(--accent-pink);
+    margin-bottom: 5px;
+    padding-left: 5px;
+}
+
+#output-frame {
+    width: 100%;
+    height: 300px;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+/* Responsiveness for User Friendliness */
+@media (max-width: 900px) {
+    .editor-panel {
+        flex-direction: column;
+    }
+    .code-editor {
+        min-height: 200px; /* Shorter on mobile */
+    }
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
